@@ -29,6 +29,7 @@ Fonte: https://zenodo.org/records/4916206
 ```bash
 pip install pandas numpy h5py matplotlib
 
+```
 
 <img width="239" height="584" alt="image" src="https://github.com/user-attachments/assets/a26b1923-86fc-452c-b238-877b420cc513" />
 
